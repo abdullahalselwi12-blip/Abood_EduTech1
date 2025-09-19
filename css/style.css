@@ -1,0 +1,303 @@
+/* ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #00000063;
+    color: #00000073;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ====== Sidebar Styles ====== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 240px;
+    height: 100%;
+    background: linear-gradient(30deg, #000000, #5c2020);
+    box-shadow: 2px 0 8px rgba(0,0,0,0.08);
+    z-index: 1001;
+    transition: left 0.3s;
+    padding-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.sidebar.open {
+    left: 0;
+}
+.sidebar .close-btn {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    font-size: 1.5rem;
+    color: #fff;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0 1.5rem;
+}
+.sidebar ul li {
+    margin-bottom: 1.2rem;
+}
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.sidebar ul li a:hover {
+    color: #FFD166;
+}
+
+/* ====== Overlay for Sidebar ====== */
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.25);
+    z-index: 1000;
+    display: none;
+}
+.sidebar-overlay.active {
+    display: block;
+}
+
+/* ====== Navbar ====== */
+header nav {
+    background-image: linear-gradient(30deg, #000000, #5a1f1f);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 2rem;
+}
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 1rem;
+}
+header nav a.active,
+header nav a:hover {
+    color: #f87c7c;
+}
+header nav ul {
+    list-style: none;
+    display: flex; /* يظهر في الشاشات الكبيرة */
+    margin: 0;
+    padding: 0;
+}
+header nav ul li {
+    margin-left: 1rem;
+}
+
+
+/* ====== Menu Icon ====== */
+.menu-icon {
+    display: none; /* يظهر فقط في الموبايل */
+    font-size: 2rem;
+    color: #fff;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 1rem;
+    z-index: 1100;
+}
+
+/* ===================== Hero Section ===================== */
+.hero-container {
+    display: flex;
+    flex-direction: column; /* لتكديس aside و section عموديًا */
+    align-items: center;    /* توسيط أفقي */
+    justify-content: center; /* توسيط عمودي */
+    min-height: 60vh;        /* ارتفاع القسم */
+    gap: 2rem;
+    text-align: center;      /* توسيط النصوص داخل section */
+    padding: 2rem;
+}
+
+.hero-container aside {
+    display: none; /* إذا لم يكن هناك محتوى في aside يمكن إخفاؤه */
+}
+
+.hero-container .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* توسيط العناصر أفقيًا */
+    justify-content: center; /* توسيط العناصر عموديًا داخل section */
+    gap: 1rem;
+}
+
+aside {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    max-width: 500px;
+}
+aside img {
+    width: 90%;
+    max-width: 400px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+main {
+    flex: 2 1 400px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 300px;
+}
+
+/* ====== Card (flip effect) ====== */
+/* ====== WOW Slider Custom Size ====== */
+#wowslider-container1 {
+    width: 100% !important;      /* العرض كامل */
+    height: 60vh !important;     /* الارتفاع 60% من ارتفاع الشاشة */
+    max-height: 600px;           /* الحد الأقصى للارتفاع لتجنب التشويه */
+    overflow: hidden;
+}
+
+#wowslider-container1 .ws_images img {
+    width: 70% !important;      /* الصورة تمتد بعرض الأسلايدر */
+    height: 70% !important;     /* الصورة تمتد بارتفاع الأسلايدر */
+    object-fit: cover;           /* تغطية كاملة بدون تشويه */
+}
+
+
+/* ====== Section Content ====== */
+section {
+    text-align: center;
+    margin: 2rem 0 0 0;
+}
+section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #291919;
+    font-weight: 700;
+}
+section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #463637;
+}
+section a.cta-btn {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+section a.cta-btn:hover {
+    background-color: #811818;
+    transform: translateY(-3px);
+}
+
+/* ====== Social Icons ====== */
+div.social-links a {
+  display: inline-block;
+  margin: 0 5px;
+  text-decoration: none;
+}
+div.social-links a i {
+  font-size: 18px;
+  color: #fff;
+  background-color: #000000;
+  padding: 10px;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  line-height: 20px;
+  transition: all 0.3s ease;
+}
+div.social-links a i:hover {
+  background-color: #811b1b;
+  transform: translateY(-3px);
+}
+
+/* ====== Footer ====== */
+footer {
+    margin-top: 70px;
+    background-image: linear-gradient(30deg, #000000, #641e1e);
+}
+footer p {
+    text-align: center;
+    color: #fff;
+    padding: 5px;
+    font-size: 14px;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 900px) {
+    .menu-icon {
+        display: block; /* يظهر فقط في الموبايل */
+    }
+    header nav ul {
+        display: none; /* تختفي القائمة */
+    }
+}
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        gap: 0.5rem;
+        min-height: auto;
+        padding: 1rem 0.5rem;
+    }
+    aside, main {
+        width: 100%;
+        min-width: unset;
+        max-width: unset;
+        padding: 1rem 0.5rem;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+    }
+    aside img {
+        width: 70%;
+        max-width: 300px;
+        margin: 0 auto 20px auto;
+    }
+    section h1 {
+        font-size: 2rem;
+    }
+    section p {
+        font-size: 1rem;
+    }
+    section a.cta-btn {
+        padding: 0.6rem 1.5rem;
+        font-size: 1rem;
+    }
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    footer {
+        margin-top: 30px;
+        font-size: 13px;
+        padding: 10px 0 6px 0;
+    }
+}

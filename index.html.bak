@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aboody EduTech</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ====== Header / Navbar ====== -->
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="./index.html">Aboody EduTech</a>
+      </div>
+      <ul>
+        <li><a href="./index.html">الرئيسية</a></li>
+        <li><a href="about/about.html">عن المنصة</a></li>
+        <li><a href="courses/courses.html">الدورات</a></li>
+        <li><a href="./Library/Library.html">المكتبة</a></li>
+        <li><a href="contact/contact.html">تواصل معنا</a></li>
+        <li><a href="./login/login.html">تسجيل الدخول</a></li>
+      </ul>
+      <button class="menu-icon" id="openSidebar">&#9776;</button>
+    </nav>
+  </header>
+<div class="container-image">
+  
+</div>
+  <!-- ====== Sidebar (للموبايل) ====== -->
+  <div class="sidebar" id="sidebar">
+    <button class="close-btn" id="closeSidebar">&times;</button>
+    <ul>
+      <li><a href="./index.html">الرئيسية</a></li>
+      <li><a href="about/about.html">عن المنصة</a></li>
+      <li><a href="courses/courses.html">الدورات</a></li>
+      <li><a href="./Library/Library.html">المكتبة</a></li>
+      <li><a href="contact/contact.html">تواصل معنا</a></li>
+      <li><a href="./login/login.html">تسجيل الدخول</a></li>
+    </ul>
+  </div>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ====== Hero Section ====== -->
+  <main class="hero-container">
+    <section class="hero-content">
+      <h1>مرحبًا بكم في المنصة التعليمية</h1>
+      <p>تعلم مهارات جديدة وطور نفسك مع أفضل الدورات.</p>
+      <a class="cta-btn" href="courses/courses.html">استعرض الدورات</a>
+      <div class="social-links">
+        <a href="https://www.facebook.com/abdullah.alselwi.735?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/d.a.m11s" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/967782799796" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <p>&copy; 2025 جميع الحقوق محفوظة لمنصة Aboody EduTech</p>
+  </footer>
+
+  <!-- Fontawesome + JS -->
+  <script src="https://kit.fontawesome.com/9e9696f065.js" crossorigin="anonymous"></script>
+  <script src="./java/main.js"></script>
+</body>
+</html>
